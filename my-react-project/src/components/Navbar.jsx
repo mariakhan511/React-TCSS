@@ -19,10 +19,12 @@ function Navbar() {
   About
 </a>
 
-          <a href="#" className="text-gray-500 hover:text-blue-600">
-            Services
-          </a>
-
+          <a
+  href="#services"
+  className="text-gray-700 hover:text-blue-600 transition"
+>
+  Services
+</a>
           <a href="#" className="text-gray-500 hover:text-blue-600">
             Projects
           </a>

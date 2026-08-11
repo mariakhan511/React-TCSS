@@ -1,6 +1,8 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/pages/About'
+import ServiceCard from './components/pages/ServiceCard'
+import Services from './components/pages/Services'
 
 function App() {
   return (
@@ -8,6 +10,7 @@ function App() {
       <Navbar />
       <Hero/>
       <About/>
+      <Services/>
     </div>
   )
 }
