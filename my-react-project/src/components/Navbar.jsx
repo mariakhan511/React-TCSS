@@ -12,9 +12,12 @@ function Navbar() {
             Home
           </a>
 
-          <a href="#" className="text-gray-500 hover:text-blue-600">
-            About
-          </a>
+         <a
+  href="#about"
+  className="text-gray-700 hover:text-blue-600 transition"
+>
+  About
+</a>
 
           <a href="#" className="text-gray-500 hover:text-blue-600">
             Services
